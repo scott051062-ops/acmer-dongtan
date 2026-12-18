@@ -233,7 +233,9 @@
       var t = d.querySelector(id);
       if (!t) return;
       e.preventDefault();
-      var top = t.getBoundingClientRect().top + window.scrollY - 72;
+      var hdr = d.querySelector('.site__in');
+      var off = (hdr ? hdr.getBoundingClientRect().height : 74) + 8;
+      var top = t.getBoundingClientRect().top + window.scrollY - off;
       window.scrollTo({ top: top, behavior: reduce ? 'auto' : 'smooth' });
     });
   });
