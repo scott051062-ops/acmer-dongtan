@@ -1,21 +1,25 @@
 /* ============================================================
-   ELIF SIHEUNG THE PRIME — 엘리프 시흥 더프라임 랜딩페이지 v2
-   화이트 #FFFFFF · 연민트/파스텔 세이지 #F2F8F4 / #E6F3EC / #DCEEE4
+   ELIF SIHEUNG THE PRIME — 엘리프 시흥 더프라임 랜딩페이지 v3
+   화이트 #FFFFFF · 연민트 #F2F9F5 / #E7F4EC / #D9EDE2
    ELIF 시그니처 그린 #1A6B52 ~ #145944 · 골드 라인 #C8A96B
    진한 포레스트 그린/차콜 텍스트 #103A2E / #1D2B27
    큰 글씨 · 고대비 · 모바일 390px 가독성 최우선
+   v3 — 하단 2단 고정바(1800-2602 풀폭 + 문자상담/관심고객 반반),
+        #inquiry 관심고객 등록 폼, 삼성 인터넷 다크모드 강제 반전 방지
+        (color-scheme: only light · prefers-color-scheme: dark 에서도 밝은 색 유지)
    ============================================================ */
 
 :root{
-  --bg:#F2F8F4;
+  color-scheme:only light;
+  --bg:#F2F9F5;
   --paper:#FFFFFF;
-  --ivory:#F2F8F4;
-  --cream:#E6F3EC;
-  --cream2:#DCEEE4;
-  --cream3:#D2E8DC;
-  --mint:#F2F8F4;
-  --mint-2:#E6F3EC;
-  --mint-3:#DCEEE4;
+  --ivory:#F2F9F5;
+  --cream:#E7F4EC;
+  --cream2:#D9EDE2;
+  --cream3:#CFE8DA;
+  --mint:#F2F9F5;
+  --mint-2:#E7F4EC;
+  --mint-3:#D9EDE2;
   --green:#1A6B52;
   --green-2:#145944;
   --green-deep:#103A2E;
@@ -38,20 +42,21 @@
   --max:1240px;
   --sec:clamp(52px,7.5vw,110px);
   --ease:cubic-bezier(.22,.61,.36,1);
-  --bar:96px;
+  --bar:144px;
 }
 
 *,*::before,*::after{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;font-size:17px}
+html{color-scheme:only light;background-color:#FFFFFF;-webkit-text-size-adjust:100%;scroll-behavior:smooth;font-size:17px}
 @media (min-width:900px){html{font-size:18px}}
 @media (max-width:359px){html{font-size:16px}}
 body{
+  color-scheme:only light;
   margin:0;
   font-family:var(--sans);
   font-size:1rem;
   line-height:1.72;
   color:var(--ink);
-  background:var(--bg);
+  background-color:var(--bg);
   -webkit-font-smoothing:antialiased;
   overflow-x:clip;
   padding-bottom:calc(var(--bar) + env(safe-area-inset-bottom,0px));
@@ -151,7 +156,7 @@ b,strong{font-weight:700}
 .hero{position:relative;overflow:hidden;background:
   radial-gradient(1100px 520px at 88% -12%, rgba(200,169,107,.20), transparent 60%),
   radial-gradient(900px 480px at 0% 100%, rgba(26,107,82,.10), transparent 60%),
-  linear-gradient(180deg,#FFFFFF 0%,#F2F8F4 100%);}
+  linear-gradient(180deg,#FFFFFF 0%,#F2F9F5 100%);}
 .hero__in{display:grid;gap:clamp(18px,3.4vw,40px);padding-block:clamp(26px,4.6vw,56px) clamp(30px,5vw,64px);align-items:center}
 @media (min-width:980px){.hero__in{grid-template-columns:1.04fr .96fr}}
 .hero__eyebrow{font-size:.86rem;font-weight:800;letter-spacing:.1em;color:var(--green-2);display:flex;align-items:center;gap:8px}
@@ -171,7 +176,7 @@ b,strong{font-weight:700}
 .telbig{
   display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center;
   margin-top:18px;padding:16px 16px 14px;border-radius:18px;
-  background:linear-gradient(180deg,#FFFFFF 0%,#E6F3EC 100%);
+  background:linear-gradient(180deg,#FFFFFF 0%,#E7F4EC 100%);
   color:var(--green-deep);box-shadow:0 12px 28px rgba(26,107,82,.16);
   border:2px solid var(--green);
 }
@@ -194,7 +199,7 @@ b,strong{font-weight:700}
 .hero__badge span{font-size:.86rem;font-weight:700;color:var(--ink-2)}
 
 /* ---------- 스탯 바 ---------- */
-.statbar{background:linear-gradient(180deg,#E6F3EC,#DCEEE4);color:var(--green-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.statbar{background:linear-gradient(180deg,#E7F4EC,#D9EDE2);color:var(--green-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .statbar__in{display:grid;grid-template-columns:repeat(4,1fr);gap:2px;padding-block:16px}
 .stat{padding:4px 6px;text-align:center;border-right:1px solid rgba(26,107,82,.18)}
 .stat:last-child{border-right:0}
@@ -206,7 +211,7 @@ b,strong{font-weight:700}
 .sec{padding-block:var(--sec);scroll-margin-top:70px}
 .sec--white{background:var(--paper)}
 .sec--ivory{background:var(--mint)}
-.sec--cream{background:linear-gradient(180deg,#E6F3EC 0%,#F2F8F4 100%)}
+.sec--cream{background:linear-gradient(180deg,#E7F4EC 0%,#F2F9F5 100%)}
 .sec--green{background:var(--mint-3);color:var(--ink)}
 .sec--green .h2{color:var(--green-deep)}
 .sec--green .h2 em{color:var(--green-2)}
@@ -303,7 +308,7 @@ b,strong{font-weight:700}
   padding:22px 20px 20px;border-radius:18px;background:var(--paper);
   border:2px solid var(--line-2);box-shadow:0 12px 26px rgba(26,107,82,.08);
 }
-.cond__i--hero{background:linear-gradient(180deg,#FFFFFF 0%,#E6F3EC 100%);border-color:var(--green);color:var(--ink);box-shadow:0 14px 30px rgba(26,107,82,.16)}
+.cond__i--hero{background:linear-gradient(180deg,#FFFFFF 0%,#E7F4EC 100%);border-color:var(--green);color:var(--ink);box-shadow:0 14px 30px rgba(26,107,82,.16)}
 .cond__i--hero .cond__k{color:var(--green-2)}
 .cond__i--hero .cond__v{color:var(--green-2)}
 .cond__i--hero .cond__d{color:var(--ink)}
@@ -336,7 +341,7 @@ b,strong{font-weight:700}
 .kp__d{margin-top:2px;font-size:.94rem;color:var(--ink-2);line-height:1.5}
 
 /* ---------- 중간 전화 바 ---------- */
-.telbar{background:linear-gradient(180deg,#E6F3EC,#DCEEE4);color:var(--green-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.telbar{background:linear-gradient(180deg,#E7F4EC,#D9EDE2);color:var(--green-deep);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .telbar__in{display:flex;flex-direction:column;align-items:center;text-align:center;gap:2px;padding-block:clamp(26px,4vw,42px)}
 .telbar__k{font-size:.98rem;font-weight:800;color:var(--green-2)}
 .telbar__t{font-size:clamp(1.34rem,4.8vw,2rem);font-weight:800;line-height:1.3;color:var(--green-deep)}
@@ -409,7 +414,7 @@ b,strong{font-weight:700}
 .visit{display:grid;gap:16px;margin-top:clamp(22px,3.6vw,38px)}
 @media (min-width:860px){.visit{grid-template-columns:1fr 1fr;align-items:stretch}}
 .visit__card{padding:22px 20px;border-radius:18px;background:var(--paper);border:2px solid var(--line-2);box-shadow:0 12px 26px rgba(26,107,82,.08)}
-.visit__card--call{background:linear-gradient(180deg,#FFFFFF 0%,#E6F3EC 100%);border-color:var(--green);color:var(--ink)}
+.visit__card--call{background:linear-gradient(180deg,#FFFFFF 0%,#E7F4EC 100%);border-color:var(--green);color:var(--ink)}
 .visit__k{font-size:.92rem;font-weight:800;letter-spacing:.06em;color:var(--gold-d)}
 .visit__card--call .visit__k{color:var(--green-2)}
 .visit__t{margin-top:4px;font-size:clamp(1.3rem,4.6vw,1.75rem);font-weight:900;color:var(--green-deep);line-height:1.3}
@@ -437,25 +442,99 @@ b,strong{font-weight:700}
 .notice{margin-top:16px;display:grid;gap:5px;font-size:.86rem;line-height:1.6;color:#45584F}
 .foot__base{margin-top:16px;display:grid;gap:3px;font-size:.82rem;color:#4E6158}
 
-/* ---------- 하단 플로팅 바 (2버튼) ---------- */
+/* ---------- 관심고객 등록 폼 (#inquiry) ---------- */
+.inq{display:grid;gap:16px;margin-top:clamp(22px,3.6vw,38px)}
+@media (min-width:920px){.inq{grid-template-columns:1.18fr .82fr;align-items:start}}
+.inqform{
+  padding:22px 20px 20px;border-radius:20px;background:var(--paper);
+  border:2px solid var(--green);box-shadow:0 14px 30px rgba(26,107,82,.12);
+}
+.inqform__k{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;font-size:clamp(1.3rem,4.6vw,1.6rem);font-weight:900;color:var(--green-deep);line-height:1.25}
+.inqform__k span{font-size:.68em;font-weight:800;color:var(--green)}
+.inqform__row{display:grid;gap:14px;margin-top:16px}
+@media (min-width:640px){.inqform__row{grid-template-columns:1fr 1fr}}
+.field{display:flex;flex-direction:column;gap:6px;min-width:0}
+.field__lbl{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 6px;font-size:1.06rem;font-weight:800;color:var(--green-deep);line-height:1.3}
+.field__lbl b{color:#C2361F;font-weight:900}
+.field__lbl em{font-style:normal;font-size:.86em;font-weight:800;color:var(--green)}
+.field__in{
+  width:100%;min-height:58px;padding:12px 14px;border-radius:14px;
+  border:2px solid var(--line-2);background:#FFFFFF;color:var(--ink);
+  font:inherit;font-size:1.14rem;font-weight:700;line-height:1.3;
+  -webkit-appearance:none;appearance:none;
+}
+.field__in::placeholder{color:#7A8B84;font-weight:600}
+.field__in:focus{outline:none;border-color:var(--green);box-shadow:0 0 0 3px rgba(26,107,82,.20)}
+.inqtype{margin:16px 0 0;padding:0;border:0;min-width:0}
+.inqtype__opts{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:8px}
+.inqtype__opt{position:relative;display:block;cursor:pointer}
+.inqtype__opt input{position:absolute;opacity:0;width:1px;height:1px}
+.inqtype__opt span{
+  display:flex;align-items:center;justify-content:center;min-height:56px;padding:8px 6px;border-radius:14px;
+  border:2px solid var(--line-2);background:var(--paper);color:var(--ink-2);
+  font-size:clamp(1.08rem,4.6vw,1.24rem);font-weight:900;line-height:1.2;
+  transition:all .15s var(--ease);
+}
+.inqtype__opt input:checked + span{background:var(--green);border-color:var(--green);color:#fff;box-shadow:0 8px 18px rgba(26,107,82,.22)}
+.inqtype__opt input:focus-visible + span{outline:3px solid var(--green);outline-offset:3px}
+.inqerr{margin-top:14px;padding:11px 14px;border-radius:12px;background:#FDEDEA;border:2px solid #D2542F;color:#8C2210;font-size:1.02rem;font-weight:800;line-height:1.45}
+.inqform__act{display:grid;gap:10px;margin-top:18px}
+.btn--sms{background:linear-gradient(180deg,#1F7A5D,#145944);color:#FFFFFF;border:2px solid var(--gold);box-shadow:0 10px 22px rgba(26,107,82,.26);font-size:1.14rem;min-height:60px}
+.btn--sms svg{width:24px;height:24px;color:#F6E9C7}
+.inqform__hint{margin-top:12px;font-size:.98rem;font-weight:600;line-height:1.6;color:var(--ink-2)}
+.inqform__hint b{color:var(--green-2);font-weight:800}
+.inqform__toast{margin-top:10px;font-size:1rem;font-weight:800;line-height:1.55;color:var(--green-2);white-space:pre-line}
+.inqform__toast:empty{display:none}
+.inqside{
+  padding:22px 20px;border-radius:20px;background:var(--paper);
+  border:2px solid var(--gold-line);box-shadow:0 12px 26px rgba(26,107,82,.08);
+}
+.inqside__k{font-size:1.16rem;font-weight:900;color:var(--green-deep);line-height:1.3}
+.inqside .vlist{margin-top:12px}
+.inqside__call{margin-top:16px;padding:16px 14px;border-radius:16px;background:var(--mint-2);border:1.5px solid var(--green);text-align:center}
+.inqside__ct{font-size:1rem;font-weight:800;color:var(--green-2)}
+.inqside__cn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:4px;font-size:clamp(1.9rem,8vw,2.4rem);font-weight:900;line-height:1.15;color:var(--green-2);font-variant-numeric:tabular-nums}
+.inqside__cn svg{width:26px;height:26px}
+.inqside__cd{margin-top:2px;font-size:.95rem;font-weight:700;color:var(--muted)}
+
+/* ---------- 하단 플로팅 바 (2단 구조: 전화 풀폭 + 문자/관심고객 반반) ---------- */
 .fbar{
   position:fixed;left:0;right:0;bottom:0;z-index:70;
-  display:grid;grid-template-columns:1fr 1fr;gap:8px;
-  padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));
-  background:rgba(255,255,255,.98);border-top:2px solid var(--mint-3);
-  box-shadow:0 -8px 24px rgba(16,58,46,.14);
+  display:grid;grid-template-columns:1fr;
+  border-top:3px solid var(--gold);
+  background:#FFFFFF;
+  box-shadow:0 -12px 30px -18px rgba(16,58,46,.50);
+  padding-bottom:env(safe-area-inset-bottom,0px);
 }
-.fbar a{
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;
-  min-height:64px;padding:6px 4px;border-radius:14px;font-weight:800;line-height:1.15;text-align:center;
+.fbar__tel{
+  display:flex;align-items:center;justify-content:center;gap:10px;
+  min-height:66px;padding:8px 10px;
+  background:linear-gradient(180deg,#1F7A5D 0%,#1A6B52 52%,#145944 100%);
+  color:var(--phone);
 }
-.fbar svg{width:24px;height:24px}
-.fbar__tel{background:var(--green);color:#fff;border:2px solid var(--gold)}
-.fbar__tel .fbar__num{font-size:clamp(1.12rem,4.9vw,1.4rem);font-weight:900;color:var(--phone);letter-spacing:.01em;font-variant-numeric:tabular-nums}
-.fbar__tel .fbar__lbl{font-size:.82rem;font-weight:800;color:#D7EBE1}
-.fbar__sms{background:var(--paper);color:var(--green-2);border:2px solid var(--green)}
-.fbar__sms b{font-size:1.06rem;font-weight:900;color:var(--green-2);line-height:1.15}
-.fbar__sms small{font-size:.92rem;color:var(--green-2);font-weight:800;letter-spacing:.01em;font-variant-numeric:tabular-nums;line-height:1.2}
+.fbar__tel svg{width:26px;height:26px;color:#F6E9C7;flex:0 0 auto}
+.fbar__telnum{
+  font-weight:900;font-size:clamp(2.05rem,9.8vw,2.55rem);line-height:1;letter-spacing:.01em;
+  color:var(--phone);font-variant-numeric:tabular-nums;
+  -webkit-text-stroke:1.6px var(--phone-ink);paint-order:stroke fill;
+  text-shadow:0 2px 0 var(--phone-ink),2px 0 0 var(--phone-ink),-2px 0 0 var(--phone-ink),0 -2px 0 var(--phone-ink),2px 2px 0 var(--phone-ink),-2px 2px 0 var(--phone-ink),2px -2px 0 var(--phone-ink),-2px -2px 0 var(--phone-ink);
+}
+.fbar__tellbl{font-size:.98rem;font-weight:800;color:#EAF6EF;white-space:nowrap}
+.fbar__row{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--gold);border-top:3px solid var(--gold)}
+.fbar__row a{
+  display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:8px 6px;
+  background:linear-gradient(180deg,#F0E0B8 0%,#DFC58C 55%,#D2B478 100%);
+  color:#1A2B12;font-size:clamp(1.05rem,4.8vw,1.2rem);font-weight:900;letter-spacing:-.01em;white-space:nowrap;
+  text-shadow:0 1px 0 rgba(255,255,255,.45);
+}
+.fbar__row a:hover{filter:brightness(1.04)}
+.fbar__row a:active{filter:brightness(.95)}
+.fbar__row svg{width:22px;height:22px;flex:0 0 auto;color:#1A3A2B}
+@media (max-width:359px){
+  .fbar__tellbl{display:none}
+  .fbar__row a{gap:5px;font-size:1rem}
+  .fbar__row svg{width:19px;height:19px}
+}
 
 /* ---------- 배지 ---------- */
 .now-badge{display:inline-flex;align-items:center;gap:8px;margin-top:14px;padding:8px 14px;border-radius:999px;background:var(--mint-2);border:1.5px solid var(--green);color:var(--green-2);font-weight:800;font-size:.96rem;line-height:1.3}
@@ -469,8 +548,48 @@ b,strong{font-weight:700}
 
 @media (min-width:1080px){
   body{padding-bottom:0}
-  .fbar{display:none}
+  .foot{padding-bottom:clamp(150px,12vw,170px)}
+  .fbar{
+    left:auto;right:24px;bottom:24px;width:auto;min-width:350px;
+    border:2.5px solid var(--gold);border-radius:16px;overflow:hidden;padding-bottom:0;
+    box-shadow:0 26px 50px -24px rgba(16,58,46,.55);
+  }
+  .fbar__tel{min-height:0;padding:13px 20px 11px;justify-content:flex-start}
+  .fbar__telnum{font-size:clamp(2rem,2.4vw,2.5rem);white-space:nowrap}
+  .fbar__tellbl{display:none}
+  .fbar__row{min-width:350px}
+  .fbar__row a{min-height:50px;font-size:1.04rem}
 }
+
+/* ============================================================
+   다크모드 강제 반전 방지 — 삼성 인터넷 다크모드 등
+   color-scheme: only light 선언 + 다크 모드에서도 밝은 화이트/연민트 고정
+   ============================================================ */
+@media (prefers-color-scheme: dark){
+  :root,html,body{color-scheme:only light}
+  html{background-color:#FFFFFF}
+  body{background-color:#F2F9F5;color:#1D2B27}
+  .site{background:rgba(255,255,255,.96)}
+  .hero{background:radial-gradient(1100px 520px at 88% -12%, rgba(200,169,107,.20), transparent 60%),radial-gradient(900px 480px at 0% 100%, rgba(26,107,82,.10), transparent 60%),linear-gradient(180deg,#FFFFFF 0%,#F2F9F5 100%)}
+  .sec--white,.frame,.tabpanel .frame,.cond__i,.keypoints li,.checklist li,.visit__card,.typecard,.balcony,.tab,.inqform,.inqside,.foot__tel a{background:#FFFFFF}
+  .sec--ivory,.tt tbody th[scope="row"]{background:#F2F9F5}
+  .sec--cream{background:linear-gradient(180deg,#E7F4EC 0%,#F2F9F5 100%)}
+  .sec--green{background:#D9EDE2}
+  .statbar,.telbar{background:linear-gradient(180deg,#E7F4EC,#D9EDE2)}
+  .foot{background:#D9EDE2}
+  .cond__i--hero,.visit__card--call,.telbig{background:linear-gradient(180deg,#FFFFFF 0%,#E7F4EC 100%)}
+  .pricehi,.balcony__i,.now-badge,.callout--green,.inqside__call,.tt--price td.hi{background:#E7F4EC}
+  .callout,.tag--gold,.cond__badge{background:#FBF5E6}
+  .tt thead th{background:#1A6B52}
+  .tt tfoot th,.tt tfoot td{background:#D9EDE2}
+  .field__in{background:#FFFFFF;color:#1D2B27}
+  .btn--line{background:#FFFFFF;color:var(--green-2)}
+  .btn--green,.btn--sms{background:linear-gradient(180deg,#1F7A5D,#145944);color:#FFFFFF}
+  .fbar{background:#FFFFFF}
+  .fbar__tel{background:linear-gradient(180deg,#1F7A5D 0%,#1A6B52 52%,#145944 100%)}
+  .fbar__row a{background:linear-gradient(180deg,#F0E0B8 0%,#DFC58C 55%,#D2B478 100%);color:#1A2B12}
+}
+
 @media (prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
   html{scroll-behavior:auto}

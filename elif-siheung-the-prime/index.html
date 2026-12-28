@@ -3,9 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="only light">
+<meta name="supported-color-schemes" content="light">
 <title>엘리프 시흥 더프라임 | 전용 84㎡ 338세대 · 선착순 동·호수 지정 자율계약제 · 계약금 5%</title>
 <meta name="description" content="엘리프 시흥 더프라임. 경기도 시흥시 거모동 일원(시흥거모 공공주택지구 B-5BL). 지하 2층~지상 최고 25층 · 4개동 · 총 338세대(일반분양 304세대), 전용 84㎡ 단일. 분양가 5억 6,910만~5억 9,930만 원. 선착순 동·호수 지정 자율계약제 · 계약금 5%(1차 500만 원) · 청약통장 불필요 · 유주택자 계약 가능 · 실거주 의무 없음. 신길온천역 도보 약 10분. 문의 1800-2602.">
-<meta name="theme-color" content="#FBF7EE">
+<meta name="theme-color" content="#FFFFFF">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="엘리프 시흥 더프라임">
 <meta property="og:title" content="엘리프 시흥 더프라임 | 전용 84㎡ 338세대 · 계약금 5% 선착순 자율계약">
@@ -28,6 +30,8 @@
   <symbol id="i-sms" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 9.6 9.6 0 0 1-2.4-.3L4 21l1.4-4.2A8.2 8.2 0 0 1 3 11.5 8.4 8.4 0 0 1 12 3a8.4 8.4 0 0 1 9 8.5Z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l5 5L20 6.5"/></symbol>
   <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 11-8 11S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+  <symbol id="i-form" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h10l6 6v10H4z"/><path d="M14 4v6h6"/><path d="M8 14h8M8 17h5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></symbol>
 </svg>
 
 <!-- ===================== 헤더 ===================== -->
@@ -616,11 +620,76 @@
   </div>
 </section>
 
-<!-- ===================== 10 견본주택 · 상담 ===================== -->
+<!-- ===================== 10 관심고객 등록 ===================== -->
+<section class="sec sec--cream" id="inquiry">
+  <div class="wrap">
+    <div class="sec__head reveal">
+      <p class="eyebrow">10 — 관심고객 등록</p>
+      <h2 class="h2">관심고객 <em>등록</em>하고<br>잔여 동·호수 · 분양가 먼저 받아보세요</h2>
+      <p class="lead">성함과 연락처, 관심 타입만 남겨 주세요. <b>문자로 바로 상담</b>해 드립니다. 등록하신 내용은 <b>010-2010-8563</b>으로 보내는 문자에 그대로 채워집니다.</p>
+    </div>
+
+    <div class="inq reveal d1">
+      <form class="inqform" id="inqForm" novalidate>
+        <p class="inqform__k">관심고객 등록 <span>30초면 충분합니다</span></p>
+
+        <div class="inqform__row">
+          <label class="field" for="inq-name">
+            <span class="field__lbl">성함 <b>*</b></span>
+            <input class="field__in" id="inq-name" name="name" type="text" placeholder="성함을 입력해 주세요" autocomplete="name" required>
+          </label>
+          <label class="field" for="inq-tel">
+            <span class="field__lbl">연락처 <b>*</b></span>
+            <input class="field__in" id="inq-tel" name="tel" type="tel" inputmode="numeric" placeholder="010-1234-5678" autocomplete="tel" maxlength="13" required>
+          </label>
+        </div>
+
+        <fieldset class="inqtype">
+          <legend class="field__lbl">관심 타입 <b>*</b> <em>전용 84㎡</em></legend>
+          <div class="inqtype__opts">
+            <label class="inqtype__opt"><input type="radio" name="type" value="84A" checked><span>84A</span></label>
+            <label class="inqtype__opt"><input type="radio" name="type" value="84B"><span>84B</span></label>
+            <label class="inqtype__opt"><input type="radio" name="type" value="둘 다"><span>둘 다</span></label>
+          </div>
+        </fieldset>
+
+        <p class="inqerr" id="inq-err" role="alert" hidden></p>
+
+        <div class="inqform__act">
+          <a class="btn btn--sms btn--wide" id="inq-send" href="sms:010-2010-8563?body=%EC%97%98%EB%A6%AC%ED%94%84%20%EC%8B%9C%ED%9D%A5%20%EB%8D%94%ED%94%84%EB%9D%BC%EC%9E%84%20%EB%B6%84%EC%96%91%20%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4" aria-label="관심고객 등록 문자 보내기 — 010-2010-8563으로 문자 앱 열기">
+            <svg aria-hidden="true"><use href="#i-sms"></use></svg>관심고객 등록 문자 보내기
+          </a>
+          <button class="btn btn--line btn--wide" type="button" id="inq-copy">
+            <svg aria-hidden="true"><use href="#i-copy"></use></svg>문자 내용 복사하기
+          </button>
+        </div>
+        <p class="inqform__hint">버튼을 누르면 <b>010-2010-8563</b>으로 보낼 내용이 자동으로 채워진 <b>문자 앱</b>이 열립니다. 문자 앱이 열리지 않으면 <b>복사하기</b>로 내용을 복사해 붙여 넣어 주세요.</p>
+        <p class="inqform__toast" id="inq-toast" role="status" aria-live="polite"></p>
+      </form>
+
+      <aside class="inqside">
+        <p class="inqside__k">관심고객 등록 안내</p>
+        <ul class="vlist">
+          <li>성함 · 연락처 · 관심 타입만 남기면 끝</li>
+          <li>남긴 내용은 010-2010-8563 문자로 바로 전송</li>
+          <li>잔여 동·호수 · 층별 분양가 · 계약금 5% 안내</li>
+        </ul>
+        <div class="inqside__call">
+          <p class="inqside__ct">전화가 더 편하시면</p>
+          <a class="inqside__cn" href="tel:1800-2602" aria-label="전화상담 1800-2602 바로 연결"><svg aria-hidden="true"><use href="#i-call"></use></svg>1800-2602</a>
+          <p class="inqside__cd">눌러서 바로 연결 · 평일·주말 상담 가능</p>
+        </div>
+        <p class="micro">※ 남겨 주신 정보는 분양 상담 안내 목적으로만 사용하며, 상담 완료 후 파기합니다.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 11 견본주택 · 상담 ===================== -->
 <section class="sec sec--white" id="visit">
   <div class="wrap">
     <div class="sec__head reveal">
-      <p class="eyebrow">10 — 견본주택 · 상담</p>
+      <p class="eyebrow">11 — 견본주택 · 상담</p>
       <h2 class="h2">견본주택에서 <em>직접 확인</em>하세요</h2>
       <p class="lead">방문 전 전화로 잔여 동·호수와 층별 분양가를 확인하시면 대기 없이 상담 받으실 수 있습니다.</p>
     </div>
@@ -691,14 +760,19 @@
 <div class="fbar" role="group" aria-label="빠른 상담">
   <a class="fbar__tel" href="tel:1800-2602" aria-label="전화상담 1800-2602 바로 연결">
     <svg aria-hidden="true"><use href="#i-call"></use></svg>
-    <span class="fbar__num">1800-2602</span>
-    <span class="fbar__lbl">전화상담</span>
+    <span class="fbar__telnum">1800-2602</span>
+    <span class="fbar__tellbl">전화상담</span>
   </a>
-  <a class="fbar__sms" href="sms:010-2010-8563?body=%EC%97%98%EB%A6%AC%ED%94%84%20%EC%8B%9C%ED%9D%A5%20%EB%8D%94%ED%94%84%EB%9D%BC%EC%9E%84%20%EB%B6%84%EC%96%91%20%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4" aria-label="문자상담 010-2010-8563">
-    <svg aria-hidden="true"><use href="#i-sms"></use></svg>
-    <b>문자상담</b>
-    <small>010-2010-8563</small>
-  </a>
+  <div class="fbar__row">
+    <a class="fbar__sms" href="sms:010-2010-8563?body=%EC%97%98%EB%A6%AC%ED%94%84%20%EC%8B%9C%ED%9D%A5%20%EB%8D%94%ED%94%84%EB%9D%BC%EC%9E%84%20%EB%B6%84%EC%96%91%20%EC%83%81%EB%8B%B4%20%EB%AC%B8%EC%9D%98%EB%93%9C%EB%A6%BD%EB%8B%88%EB%8B%A4" aria-label="문자상담 010-2010-8563으로 문자 보내기">
+      <svg aria-hidden="true"><use href="#i-sms"></use></svg>
+      <span>문자상담</span>
+    </a>
+    <a class="fbar__reg" href="#inquiry" aria-label="관심고객 등록 폼으로 이동">
+      <svg aria-hidden="true"><use href="#i-form"></use></svg>
+      <span>관심고객 등록</span>
+    </a>
+  </div>
 </div>
 
 <script src="main.js"></script>
