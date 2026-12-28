@@ -7,6 +7,7 @@
    v3 — 하단 2단 고정바(1800-2602 풀폭 + 문자상담/관심고객 반반),
         #inquiry 관심고객 등록 폼, 삼성 인터넷 다크모드 강제 반전 방지
         (color-scheme: only light · prefers-color-scheme: dark 에서도 밝은 색 유지)
+   v4 — 하단 고정바 2줄째(문자상담 / 관심고객 등록) 글자 22px·아이콘 26px·높이 60px로 확대
    ============================================================ */
 
 :root{
@@ -42,7 +43,7 @@
   --max:1240px;
   --sec:clamp(52px,7.5vw,110px);
   --ease:cubic-bezier(.22,.61,.36,1);
-  --bar:144px;
+  --bar:148px;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -522,18 +523,18 @@ b,strong{font-weight:700}
 .fbar__tellbl{font-size:.98rem;font-weight:800;color:#EAF6EF;white-space:nowrap}
 .fbar__row{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:var(--gold);border-top:3px solid var(--gold)}
 .fbar__row a{
-  display:flex;align-items:center;justify-content:center;gap:8px;min-height:56px;padding:8px 6px;
+  display:flex;align-items:center;justify-content:center;gap:7px;min-height:60px;padding:8px 4px;
   background:linear-gradient(180deg,#F0E0B8 0%,#DFC58C 55%,#D2B478 100%);
-  color:#1A2B12;font-size:clamp(1.05rem,4.8vw,1.2rem);font-weight:900;letter-spacing:-.01em;white-space:nowrap;
+  color:#1A2B12;font-size:clamp(1.12rem,5.65vw,1.4rem);font-weight:900;letter-spacing:-.02em;line-height:1.1;white-space:nowrap;
   text-shadow:0 1px 0 rgba(255,255,255,.45);
 }
 .fbar__row a:hover{filter:brightness(1.04)}
 .fbar__row a:active{filter:brightness(.95)}
-.fbar__row svg{width:22px;height:22px;flex:0 0 auto;color:#1A3A2B}
+.fbar__row svg{width:26px;height:26px;flex:0 0 auto;color:#1A3A2B}
 @media (max-width:359px){
   .fbar__tellbl{display:none}
-  .fbar__row a{gap:5px;font-size:1rem}
-  .fbar__row svg{width:19px;height:19px}
+  .fbar__row a{gap:4px;font-size:clamp(1rem,5.1vw,1.2rem)}
+  .fbar__row svg{width:22px;height:22px}
 }
 
 /* ---------- 배지 ---------- */
@@ -548,7 +549,7 @@ b,strong{font-weight:700}
 
 @media (min-width:1080px){
   body{padding-bottom:0}
-  .foot{padding-bottom:clamp(150px,12vw,170px)}
+  .foot{padding-bottom:clamp(166px,12vw,186px)}
   .fbar{
     left:auto;right:24px;bottom:24px;width:auto;min-width:350px;
     border:2.5px solid var(--gold);border-radius:16px;overflow:hidden;padding-bottom:0;
@@ -557,8 +558,8 @@ b,strong{font-weight:700}
   .fbar__tel{min-height:0;padding:13px 20px 11px;justify-content:flex-start}
   .fbar__telnum{font-size:clamp(2rem,2.4vw,2.5rem);white-space:nowrap}
   .fbar__tellbl{display:none}
-  .fbar__row{min-width:350px}
-  .fbar__row a{min-height:50px;font-size:1.04rem}
+  .fbar__row{min-width:392px}
+  .fbar__row a{min-height:58px;font-size:1.22rem;gap:8px}
 }
 
 /* ============================================================
