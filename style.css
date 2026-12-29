@@ -792,3 +792,33 @@ html.no-js .reveal{opacity:1;transform:none}
   .hero__title{font-size:2rem}
   .saving__range{font-size:1.7rem}
 }
+
+/* ---------- [긴급] 발코니 확장비 0원 + 17개 특화품목 무상제공 배너 (2026-12-29) ---------- */
+.urgent{
+  position:relative;margin:0 0 18px;padding:16px 16px 15px;
+  background:linear-gradient(155deg,#E0232D 0%,#BE161E 52%,#900D14 100%);
+  border:3px solid #FFD24A;border-radius:16px;color:#fff;
+  box-shadow:0 8px 0 #6E0A10,0 26px 40px -24px rgba(120,10,16,.7);
+  word-break:keep-all;overflow:hidden;
+}
+.urgent::after{content:"";position:absolute;right:-60px;top:-70px;width:220px;height:220px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,226,77,.28),rgba(255,226,77,0));pointer-events:none}
+.urgent__tag{display:inline-flex;align-items:center;gap:8px;margin:0 0 8px;padding:5px 14px 4px;border-radius:999px;background:#FFE24D;color:#7A0A0E;font-size:clamp(1rem,.92rem + .35vw,1.16rem);font-weight:700;line-height:1.3;letter-spacing:.02em}
+.urgent__dot{width:9px;height:9px;border-radius:50%;background:#D8202A;box-shadow:0 0 0 4px rgba(216,32,42,.25);animation:urgentPulse 1.1s ease-in-out infinite}
+@keyframes urgentPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.55}}
+.urgent__h{margin:0;font-family:var(--sans);font-weight:700;color:#fff;font-size:clamp(1.46rem,1.05rem + 2.1vw,2.1rem);line-height:1.24;letter-spacing:-.035em;text-shadow:0 2px 0 rgba(70,0,0,.5)}
+.urgent__h em{font-style:normal;color:#FFE24D}
+.urgent__sub{margin:8px 0 0;font-size:clamp(.98rem,.92rem + .3vw,1.1rem);font-weight:700;color:#FFE6BF;line-height:1.5}
+.urgent__sub s{color:#fff;opacity:.92;text-decoration-color:#FFE24D;text-decoration-thickness:3px}
+.urgent__note{display:inline-block;margin-left:2px;padding:1px 8px;border-radius:6px;background:rgba(0,0,0,.3);font-size:.86em;color:#FFE24D;white-space:nowrap}
+.urgent__types{display:grid;grid-template-columns:1fr;gap:6px;margin:11px 0 0;padding:0;list-style:none}
+@media (min-width:640px){.urgent__types{grid-template-columns:1fr 1fr}}
+.urgent__types li{display:flex;align-items:baseline;gap:7px;padding:7px 10px 6px;border-radius:10px;background:rgba(0,0,0,.24);border:1.5px solid rgba(255,210,74,.55);font-size:clamp(1rem,.95rem + .25vw,1.1rem);font-weight:700;line-height:1.25;white-space:nowrap}
+.urgent__ty{color:#fff}
+.urgent__old{color:#FFD7D7;font-weight:500;text-decoration:line-through;text-decoration-color:#FFE24D;text-decoration-thickness:2.5px}
+.urgent__arw{color:#FFD24A}
+.urgent__types b{margin-left:auto;color:#FFE24D;font-size:1.24em;letter-spacing:-.01em}
+.urgent-line{display:block;margin-top:14px;padding:10px 14px;border-radius:12px;background:#B4141C;border:2px solid #FFD24A;color:#fff;font-weight:700;font-size:clamp(1.04rem,.96rem + .45vw,1.24rem);line-height:1.45;word-break:keep-all}
+.urgent-line em{font-style:normal;color:#FFE24D}
+.urgent-line span{display:inline-block;margin-left:4px;font-size:.82em;font-weight:700;color:#FFE6BF}
+@media (prefers-reduced-motion:reduce){.urgent__dot{animation:none}}
+.tag--urgent{background:#FFF1C9;border-color:#C99C4E;color:#8A1218}
