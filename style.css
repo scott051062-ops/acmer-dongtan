@@ -807,6 +807,11 @@ html.no-js .reveal{opacity:1;transform:none}
 @keyframes urgentPulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.35);opacity:.55}}
 .urgent__h{margin:0;font-family:var(--sans);font-weight:700;color:#fff;font-size:clamp(1.46rem,1.05rem + 2.1vw,2.1rem);line-height:1.24;letter-spacing:-.035em;text-shadow:0 2px 0 rgba(70,0,0,.5)}
 .urgent__h em{font-style:normal;color:#FFE24D}
+.urgent__benefit{margin:7px 0 0;font-size:clamp(1rem,.95rem + .3vw,1.16rem);font-weight:700;color:#FFE6BF;line-height:1.45}
+.urgent__h2{margin:5px 0 0;font-family:var(--sans);font-weight:700;color:#fff;font-size:clamp(1.2rem,1.02rem + 1.05vw,1.52rem);line-height:1.3;letter-spacing:-.03em;text-shadow:0 2px 0 rgba(70,0,0,.5)}
+.urgent__h2 em{font-style:normal;color:#FFE24D}
+.urgent__cau{display:block;width:fit-content;max-width:100%;margin:9px 0 0;padding:4px 11px;border-radius:8px;background:rgba(0,0,0,.32);font-size:clamp(.9rem,.86rem + .2vw,1rem);font-weight:700;color:#FFE24D;line-height:1.45}
+.urgent__cau span{font-weight:500;color:#FFE6BF}
 .urgent__sub{margin:8px 0 0;font-size:clamp(.98rem,.92rem + .3vw,1.1rem);font-weight:700;color:#FFE6BF;line-height:1.5}
 .urgent__sub s{color:#fff;opacity:.92;text-decoration-color:#FFE24D;text-decoration-thickness:3px}
 .urgent__note{display:inline-block;margin-left:2px;padding:1px 8px;border-radius:6px;background:rgba(0,0,0,.3);font-size:.86em;color:#FFE24D;white-space:nowrap}
